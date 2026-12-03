@@ -1,0 +1,2 @@
+FORJA incluye pdf.js (pdf.min.mjs, pdf.worker.min.mjs), versión 4.10.38
+Copyright Mozilla Foundation — Licencia Apache 2.0: https://www.apache.org/licenses/LICENSE-2.0
